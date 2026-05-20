@@ -1,6 +1,6 @@
+1) I would fit my automated tests in Github actions that run whenever code is pushed because it completely removes the risk of the developer forgetting to run checks and catches bugs. For a recipe project in specific, this is especially valuable because it has so many UI components and user flows that are too tedious to test by hand each time. Automating it on push allows for regressions to get caught the second they are introduced into the codebase rather than piling up until the end of the sprint/PR.
+2) No.
+3) Navigation mode tests how a webpage loads over time, giving an overall performance report on the initial load, but can't analyze ongoing user interactions or changes to the page after it loads. Snapshot mode captures the page on its current state, and is best for searching for accessibility issues, but not so useful for performance measurements or tracking DOM changes over time.
+4) Some improvements include adding descriptive alt text to product images for a higher accessibility score, improving color contrast on text elements, and caching files longer so reload is faster for returning users.
 
-
-
-
-
-
+![Test Results](sc.png)
